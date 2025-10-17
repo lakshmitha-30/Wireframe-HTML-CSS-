@@ -1,0 +1,262 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin:40px 110px;
+    padding: 250px;
+    margin-top: -230px;
+  }
+  .topnav{
+    position: relative;
+    overflow: hidden;
+    background-color: #ffffff;
+    border:1px solid black;
+    width:800px;
+    height:40px;
+  }
+  .topnav a{
+    float: left;
+    color: #000000;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    border-right:1px solid black;
+  }
+  .topnav a:hover{
+    background-color: #fff;
+    color: black;
+  }
+  .topnav-right{
+    float: right;
+    border-left:1px solid black;
+    background-color: darkgrey;
+  }
+  .layout-2{
+    display:flex;
+  }
+  .screen{
+    width: 588px;
+    height: 220px;
+    border: 1px double black;
+    background-color: white;
+    margin:10px ;
+    margin-left: 2px;
+    float:left;
+    overflow:scroll;
+    overflow-x:hidden;
+  }
+  .screen input[type="radio"] {
+    display:inline;
+    text-align: center;
+  }
+  .screen-2{
+    width: 530px;
+    border: 1px solid black;
+    height:180px;
+    margin: 10px;
+    position: relative;
+    background-color: white;
+    overflow: hidden;
+  }
+  .screen-2 svg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+  }
+  .dimension-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 17px;
+    font-weight: bold;
+    color: black;
+    z-index: 1;
+    padding: 2px 4px;
+  }
+  .login-box {
+    border: 1px solid black;
+    margin: 10px -1px;
+    width:226px;
+    height:220px;
+    overflow:scroll;
+    overflow-x:hidden;
+  }
+  .login-box h3 {
+    border:1px solid white;
+    background-color: darkgrey;
+    margin:0px;
+    font-size: 15px;
+    font-weight:normal;
+  }
+  .login-box input[type="text"],
+  .login-box input[type="password"] {
+    width: 60%;
+    height: 1px;
+    padding: 8px;
+    margin: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+  }
+  .login-box input[type="log in "] {
+    width: 30%;
+    padding: 10px;
+    background-color: darkgrey;
+    color: black;
+    border: 1px solid black;
+    border-radius: 1px;
+    cursor: pointer;
+    float: center;
+    margin-left: 60px;
+    text-align: center;
+    height:1px;
+  }
+  p{
+    text-align: center;
+    margin-top: 10px;
+  }
+  .signup-button {
+    width: 30%;
+    padding: 10px;
+    background-color: darkgrey;
+    color: black;
+    border: 1px solid black;
+    border-radius: 1px;
+    cursor: pointer;
+    margin-left:60px;
+    text-align: center;
+    height:1px;
+  }
+    .ad-space{
+      border:1px solid black;
+      position: absolute;
+      width:220px;
+      height:457px;
+      overflow:scroll;
+      overflow-x:hidden;
+      margin-left:380px;
+      margin-top:-307px;
+      margin-bottom: -30px;
+    }
+    .ad-space h4{
+      background-color: darkgrey;
+      margin-top:1px;
+      font-size: 14px;
+      font-weight:normal;
+    }
+    .layout-3{
+      display:flex;
+    }
+    .statistics{
+      width: 190px;
+      background-color:white;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+      border: 1px solid #000000;
+      height:300px;
+      overflow:scroll;
+      overflow-x:hidden;
+      font-size:15px;
+      font-weight:normal;
+    }
+    .statistics h2 {
+      margin: 0px;
+      border:1px solid white;
+      background-color: darkgrey;
+      font-size: 15px;
+    }
+    ul{
+      list-style-type: none;
+      margin-left:-40px;
+      margin-top: -3px;
+    }
+    .featured-tests {
+      width: 372px;
+      background-color:white;
+      border: 1px solid #000000;
+      margin:0px;
+      margin-left:10px;
+      height:25px;
+    }
+    .featured-tests h2{
+     text-align: left;
+     margin:0px;
+     font-size: 15px;
+    }
+  
+    .plants{
+      width: 372px;
+      background-color:white;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+      border: 1px solid #000000;
+      height:276px; 
+      overflow:scroll;
+      overflow-x:hidden;
+      margin: 5px -1px;
+    }
+    .plants h2{
+      margin: 0px;
+      border:1px solid white;
+      background-color: darkgrey;
+      font-size: 15px;
+      font-weight:bold;
+    }
+    
+    .Popular-tests {
+    background-color:white;
+    width: 190px;
+    margin-top:-10px;
+    }
+    .Popular-tests h2 {
+      font-size: 15px;
+      background-color: white;
+      border:1px solid black;
+      width:190px;
+      text-align: left;
+      font-weight:normal;
+    }
+
+      .mughal{
+        border: 1px solid black;
+        width:190px;
+        background-color:white;
+        margin-top: -10px;
+        overflow:scroll;
+        overflow-x:hidden;
+        height:130px;
+      }
+      .mughal h2{
+        background-color: darkgrey;
+        font-size: 15px;
+        margin:0px
+      }
+
+    .recomended-tests{
+      width: 370px;
+      background-color:white;
+      border: 1px solid #000000;
+      margin-top: -1px;
+      height:20px;
+    }
+    .recomended-tests h2{
+      text-align: left;
+      font-size: 15px;
+      font-weight:normal;
+    }
+    .mughal-2{
+      width: 370px;
+      background-color:white;
+      border: 1px solid #000000;
+      margin-top:1px;
+      height:130px;
+      overflow:scroll;
+      overflow-x:hidden;
+
+    }
+    .mughal-2 h2{
+        background-color: darkgrey;
+        font-size: 15px;
+        margin:0px;
+        font-weight:bold;}
+      
